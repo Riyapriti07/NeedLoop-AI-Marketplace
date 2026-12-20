@@ -1,0 +1,13 @@
+version: "3.8"
+services:
+  mongodb:
+    image: mongo:7
+    container_name: needloop-mongo
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - needloop_mongo_data:/data/db
+
+volumes:
+  needloop_mongo_data:

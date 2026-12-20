@@ -1,0 +1,100 @@
+FIRST TERMINAL
+
+cd backend
+npm run start:dev
+
+SECOND TERMINAL
+cd ai-service
+.\venv\Scripts\Activate.ps1
+uvicorn main:app --reload --port 8000
+
+THIRD TERMINAL
+cd frontend
+npm run dev
+
+Frontend       → localhost:5173 ✅
+AI Service     → localhost:8000 ✅
+Backend        → localhost:3000 ✅
+
+
+OUTPUT
+
+open at: localhost:5173/dashboard
+1.Add a Resource
+
+Click - List a Resource
+For our first test, use this example:
+
+Name: Brush Cutter
+Description: Machine for cutting grass and weeds in agricultural fields                   EMAIL: riyapriti07@gmail.com
+Category: Agriculture                                                                     PASSWORD: 1234567890
+Price per day: ₹400
+Max duration: 1 day
+Condition: Good ✅
+Address: Optional
+click Add Resource.
+
+2.Next step — test the AI matching
+
+Now we need to act as a different person who needs the resource.
+
+Step 1: Log out                                                                           
+At the top-right, click:Logout
+
+Step 2: Create another account
+
+Click Get Started → Register.
+
+For the second test account, you can use:
+
+EMAIL : ramkrishna10@gmail.com
+                                                                                        
+PASSWORD: 0987654321
+
+You are now logged in as RAMAKRISHNA, which is the second user (the seeker).
+
+Now let's test the main NeedLoop feature.
+
+Step 1 — Click Post a Need
+
+On the dashboard, click:
+
+Post a Need
+
+1. What do you need?
+
+Enter:
+
+I need something to cut grass and weeds in my field.
+
+2. Required date: Choose tomorrow's date.
+
+3. Duration (days) :Enter 1
+
+4. Budget (₹) :Enter 500
+
+We are using ₹500 because the Brush Cutter is listed at ₹400/day, so it should fit within the budget.
+
+Then
+
+Click: Find Matches
+Optional message
+
+You can leave it empty for the first test.
+
+Or enter:
+
+I would like to use the Brush Cutter for one day. Please let me know if it is available.
+Step 2 — Click
+
+Send Request
+
+Next step
+
+Now we should test the owner side.
+
+The owner of the Brush Cutter should receive the request and be able to:
+
+Step 1
+
+Click Requests in the top navigation bar.
